@@ -1,0 +1,1 @@
+import{a9 as r}from"./client-Dwi9Q3b0.js";function o(){return r({url:"/member/user/clone/info",method:"get"})}function n(e){return r({url:"/member/user/clone",method:"post",data:e})}function u(e){return r({url:"/member/user/clone/update",method:"put",data:e})}export{n as c,o as g,u};
